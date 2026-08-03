@@ -6,3 +6,7 @@
 - Ho ten: Pham Quoc Huy
 - MSSV: B2404988
 - Lop: CT114H-01
+
+## Muc tieu
+
+Hoan thanh bai thi mon Nhap mon Cong nghe phan mem.
