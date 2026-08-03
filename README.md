@@ -10,3 +10,9 @@
 ## Muc tieu
 
 Hoan thanh bai thi mon Nhap mon Cong nghe phan mem.
+
+## Cong cu su dung
+
+- Git
+- GitHub
+- Draw.io
